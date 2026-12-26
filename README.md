@@ -19,7 +19,7 @@ npm run preview
 ## 2. Personalize Your Details (2 Minutes)
 
 Open **`src/data/portfolioData.js`** and update:
-- `PROFILE` — add your real GitHub and LinkedIn URLs (`helloankitdevloper@gmail.com` and `+91 81125 85846` are already set).
+- `PROFILE` — add your real GitHub URL (`helloankitdevloper@gmail.com` and `+91 81125 85846` are already set).
 - `PROJECTS` — your 5 Desktop projects (`RelazionExpo`, `HostingPro`, `Import & Export Website`, `Evently Ticket UI`, `FickleFlight`) are already added; add live demo / GitHub URLs and optional screenshots (`image: '/projects/shot.png'`) whenever ready.
 
 Also update your live domain inside:

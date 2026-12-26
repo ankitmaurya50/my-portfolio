@@ -21,10 +21,9 @@ export const PROFILE = {
   whatsappPrefill:
     'Hi Ankit, I checked your portfolio and want to talk about a project.',
 
-  // Add your actual GitHub and LinkedIn URLs here
+  // Add your actual GitHub URL here
   socials: {
     github: 'https://github.com/yourusername',
-    linkedin: 'https://linkedin.com/in/yourusername',
   },
 };
 

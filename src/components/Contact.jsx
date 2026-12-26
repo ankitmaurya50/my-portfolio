@@ -9,7 +9,6 @@ import {
   Clock,
   Copy,
   Github,
-  Linkedin,
   Mail,
   MapPin,
   MessageCircle,
@@ -265,15 +264,6 @@ export default function Contact({ selectedService, onNotify }) {
                 aria-label="GitHub profile"
               >
                 <Github size={17} />
-              </a>
-              <a
-                href={PROFILE.socials.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="icon-btn"
-                aria-label="LinkedIn profile"
-              >
-                <Linkedin size={17} />
               </a>
             </div>
           </motion.div>

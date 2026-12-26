@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Linkedin, Mail, MessageCircle, Phone } from 'lucide-react';
+import { ArrowUp, Github, Mail, MessageCircle, Phone } from 'lucide-react';
 import { PROFILE, SERVICES } from '../data/portfolioData';
 
 export default function Footer({ onSelectService }) {
@@ -32,15 +32,6 @@ export default function Footer({ onSelectService }) {
                 aria-label="GitHub"
               >
                 <Github size={16} />
-              </a>
-              <a
-                href={PROFILE.socials.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="icon-btn"
-                aria-label="LinkedIn"
-              >
-                <Linkedin size={16} />
               </a>
               <a
                 href={`mailto:${PROFILE.email}`}
